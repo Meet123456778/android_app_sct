@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="color_0_174_239">#FF00AEEF</color>
+    <color name="color_29_161_242">#FF1DA1F2</color>
+    <color name="color_107_114_128">#FF6B7280</color>
+    <color name="color_119_119_119">#FF777777</color>
+    <color name="color_158_158_158">#FF9E9E9E</color>
+    <color name="color_215_213_213">#FFD7D5D5</color>
+    <color name="color_230_234_239">#FFE6EAEF</color>
+    <color name="color_244_246_248">#FFF4F6F8</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

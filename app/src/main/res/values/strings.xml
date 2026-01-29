@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="search">Search</string>
+    <string name="hello">HELLO</string>
+    <string name="welcome_to_siddhi_computer_tec">Welcome To SIDDHI COMPUTER TECHNOLOGY</string>
+    <string name="learn_new_skills">Learn New Skills</string>
+    <string name="join_our_best_computer_courses">Join Our Best Computer Courses</string>
+    <string name="get_started">Get Started</string>
+    <string name="basic_computer">Basic Computer</string>
+    <string name="ms__office">Ms. Office</string>
+    <string name="programming">Programming</string>
+    <string name="tally___gst">Tally + GST</string>
+    <string name="why_you_choose_us_">Why you choose us?</string>
+    <string name="expert_facult">Expert Facult</string>
+    <string name="practical_training">Practical Training</string>
+    <string name="certified_courses">Certified Courses</string>
+    <string name="home">Profile</string>
+</resources>
